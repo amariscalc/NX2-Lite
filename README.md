@@ -45,6 +45,22 @@ NX2-Lite replaces the permanently connected desktop computer usually required du
 
 ---
 
+## 🖼️ Interface previews
+
+The responsive web dashboard is designed for local access from a phone, tablet or computer. These illustrations reproduce the v0.3.2 interface layout using demonstration data; they are not live device screenshots.
+
+| BASIC file workspace | Wi-Fi settings |
+| :---: | :---: |
+| <img src="screenshots/01-install.svg" alt="NX2-Lite BASIC file workspace preview" width="420"> | <img src="screenshots/02-settings.svg" alt="NX2-Lite Wi-Fi settings preview" width="420"> |
+| File upload, program preview and typing speed | Network scanning, active connection and access point status |
+
+| System resources | Activity log |
+| :---: | :---: |
+| <img src="screenshots/03-system.svg" alt="NX2-Lite system resources preview" width="420"> | <img src="screenshots/04-logs.svg" alt="NX2-Lite activity log preview" width="420"> |
+| Available memory, backend usage and uptime | Local diagnostics and recovery events |
+
+---
+
 ## 🧰 Hardware
 
 | Item | Purpose |
